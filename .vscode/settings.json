@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "steamworks-game.sln"
+    "dotnet.defaultSolution": "steamworks-game.slnx"
 }
